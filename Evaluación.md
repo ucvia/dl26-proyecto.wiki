@@ -21,12 +21,10 @@ Nota = min{ α · (0.60·NB + 0.15·HUB + 0.25·INT), 20 }
 
 | Hito | Detalle |
 |---|---|
-| **Propuesta** | DD/MM/2026. Problema, modelo base y dataset elegidos, en medio párrafo por correo. No tiene nota, pero **sin aprobación de la propuesta no se corrige el proyecto**. |
-| **Entrega** | DD/MM/2026, 23:59 (hora Caracas). |
-| **Presentaciones** | DD/MM/2026. Diez minutos por proyecto, con demostración en vivo. |
+| **Propuesta** | **19/10/2026**. Problema, modelo base y dataset elegidos, en medio párrafo por correo. No tiene nota, pero **sin aprobación de la propuesta no se corrige el proyecto**. |
+| **Entrega** | **27/10/2026, 23:59** (hora Caracas). |
+| **Presentaciones** | **28/10/2026**. Diez minutos por proyecto, con demostración en vivo. |
 | **Penalización** | 2 ptos/día de retraso, hasta un máximo de 5 días. Después, la nota es 0. |
-
-> Las fechas exactas se publicarán en el enunciado definitivo.
 
 ## Qué suma a α
 
